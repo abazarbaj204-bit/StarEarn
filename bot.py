@@ -4,8 +4,6 @@ import sqlite3
 import os
 from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 
-import os
-
 BOT_TOKEN = os.getenv("9202478088:AAHD2QYpbgmoptw7Pcu8BXluWp9Vu20YwC8")
 
 bot = telebot.TeleBot(BOT_TOKEN)
